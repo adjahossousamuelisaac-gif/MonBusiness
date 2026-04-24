@@ -1,0 +1,42 @@
+.sale-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #34495e;
+}
+
+.form-select {
+    padding: 8px 12px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-select:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.error-message {
+    padding: 12px;
+    background: #ffe5e5;
+    color: #e63946;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.no-sales {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+}
