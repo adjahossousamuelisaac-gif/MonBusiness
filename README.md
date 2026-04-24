@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📁 Structure complète du projet
 
 monbusiness/
@@ -79,3 +80,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# MonBusiness
+MonBusiness est une application web de gestion de stock et de ventes destinée aux petits commerçants en Côte d'Ivoire et en Afrique de l'Ouest.
+>>>>>>> f4f4f97f84d98bc057433901f16dcbc481ebdc49
